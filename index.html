@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UOU 디자인 · 울리니 공식형 — 미리보기</title>
+<link rel="icon" href="UOU_CI/svg/uou-logomark-solid.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--primary:#006B3C;--deep:#004D2B;--yellow:#F2A900;--gray:#58595B;--ink:#1A1A1A;--ink80:#333;--ink60:#666;--body:#222;--hair:#E5E5E5;--warm:#F7F7F5;--pearl:#FAFAFA;--new:#E63946;
+--u-body:#B9D887;--u-pattern:#99C45C;--u-cream:#F9E79B;--u-mark:#76A854;--u-line:#2C3D28;--u-blush:#EDBE7F;--u-mouth:#F08C8C;
+--font:YoonGothic,Pretendard,"Noto Sans KR","Malgun Gothic",-apple-system,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);color:var(--body);font-size:15px;line-height:1.7;letter-spacing:-.3px;font-synthesis:none}
+a{color:var(--primary);text-decoration:none}a:hover{text-decoration:underline;color:var(--deep)}
+:focus-visible{outline:2px solid var(--yellow);outline-offset:2px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.app-head{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96);border-bottom:1px solid var(--hair)}
+.app-head .wrap{display:flex;align-items:center;gap:20px;min-height:64px;min-width:0}
+.app-head img{height:30px;display:block}.app-head .title{font-weight:600;font-size:16px;color:var(--ink);white-space:nowrap}
+.tabs{display:flex;gap:4px;margin-left:auto;overflow-x:auto;min-width:0}
+.tabs a{display:flex;align-items:center;min-height:48px;padding:0 12px;color:var(--ink60);font-weight:600;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs a:hover{color:var(--primary);text-decoration:none;border-bottom-color:var(--primary)}
+.band{padding:88px 0}.band-warm{background:var(--warm)}.band-dark{background:var(--deep);color:#fff}
+.eyebrow{font-size:13px;font-weight:600;color:var(--primary);letter-spacing:0;margin:0 0 8px}.band-dark .eyebrow{color:var(--yellow)}
+h1{font-size:52px;line-height:1.2;letter-spacing:-1.04px;font-weight:700;color:var(--ink);margin:0 0 20px}
+h2{font-size:28px;line-height:1.35;letter-spacing:-.56px;font-weight:700;color:var(--ink);margin:0 0 12px}.band-dark h2{color:#fff}
+h3{font-size:18px;line-height:1.45;font-weight:600;color:var(--ink);margin:0 0 8px}
+.lead{font-size:20px;line-height:1.55;letter-spacing:-.4px;color:var(--ink80);max-width:720px;margin:0 0 28px}
+.sub{color:var(--ink60);max-width:760px;margin:0 0 36px}.band-dark .sub{color:#D0D0D0}
+.grid{display:grid;gap:20px}.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}.g6{grid-template-columns:repeat(6,1fr)}
+@media (max-width:1024px){.g6{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:834px){.g3,.g4{grid-template-columns:repeat(2,1fr)}.g6{grid-template-columns:repeat(3,1fr)}h1{font-size:40px}}
+@media (max-width:640px){.g2,.g3,.g4{grid-template-columns:1fr}.g6{grid-template-columns:repeat(2,1fr)}.band{padding:56px 0}.wrap{padding:0 20px}h1{font-size:32px}.app-head .title{display:none}.app-head img{height:24px}}
+.hero{padding:88px 0 72px}
+.hero-row{display:flex;gap:56px;align-items:center}.hero-row>div:first-child{flex:1;min-width:0}
+.hero-fig{width:240px;flex:none}
+@media (max-width:834px){.hero-row{flex-direction:column;align-items:flex-start}.hero-fig{width:150px}}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 24px;border-radius:4px;font:600 15px/1 var(--font);border:1px solid var(--primary)}
+.btn-primary{background:var(--primary);color:#fff}.btn-primary:hover{background:var(--deep);color:#fff;text-decoration:none}
+.btn-outline{color:var(--primary);background:transparent}.btn-outline:hover{background:#F2F8F5;text-decoration:none}
+.btn-on-dark{color:#fff;border-color:#fff}.btn-on-dark:hover{background:rgba(255,255,255,.08);text-decoration:none;color:#fff}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.diff{border:1px solid var(--hair);border-radius:8px;overflow:hidden;background:#fff}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--hair);vertical-align:top}th{background:var(--pearl);font-weight:600;color:var(--ink80)}
+@media (max-width:640px){.diff table,.diff tbody,.diff tr,.diff td{display:block}.diff thead{display:none}.diff tr{border-bottom:1px solid var(--hair);padding:8px 0}.diff td{border:0;padding:4px 14px}.diff td::before{content:attr(data-h);display:block;font-size:13px;font-weight:600;color:var(--ink60)}}
+.sw{border:1px solid var(--hair);border-radius:8px;overflow:hidden;background:#fff}
+.sw .chip{height:72px}.sw .meta{padding:10px 12px;font-size:13px;line-height:1.5;color:var(--ink60)}.sw .meta b{display:block;color:var(--ink);font-size:14px}
+.pose{background:#fff;border:1px solid var(--hair);border-radius:8px;padding:16px 12px 12px;text-align:center}
+.pose img{height:120px;max-width:100%;object-fit:contain}
+.pose b{display:block;font-size:14px;color:var(--ink);margin-top:8px}.pose span{font-size:12px;color:var(--ink60);line-height:1.5;display:block}
+.card{background:#fff;border:1px solid var(--hair);border-radius:8px;padding:24px;transition:box-shadow .2s,transform .2s}
+a.card{display:block;color:inherit}a.card:hover{box-shadow:0 6px 20px rgba(0,0,0,.08);transform:translateY(-1px);text-decoration:none}
+.card .date{font-size:13px;color:var(--ink60);margin-top:10px}
+.badge{display:inline-block;font:700 11px/1.4 var(--font);letter-spacing:0;border-radius:2px;padding:3px 6px;vertical-align:middle}
+.b-new{background:var(--new);color:#fff}.b-cat{border:1px solid var(--primary);color:var(--primary);font-weight:600}.b-ul{background:var(--u-body);color:var(--u-line)}
+.callout{display:flex;gap:20px;align-items:center;background:var(--u-cream);color:var(--u-line);border-radius:8px;padding:24px;font-size:17px;line-height:1.65}
+.callout img{height:96px;flex:none}
+.callout b{color:var(--u-line)}
+.empty{background:#fff;border:1px solid var(--hair);border-radius:8px;padding:40px 24px;text-align:center;color:var(--ink60);font-size:17px}
+.empty img{height:110px;display:block;margin:0 auto 12px}
+.rules{list-style:none;padding:0;margin:0}.rules li{padding:10px 0 10px 32px;position:relative;border-bottom:1px solid var(--hair)}
+.rules li::before{content:"✕";position:absolute;left:4px;top:10px;color:#B3261E;font-weight:700}
+.ok li::before{content:"✓";color:var(--primary)}
+.official{background:#fff;border:1px solid var(--hair);border-radius:8px;padding:12px;margin-top:20px}.official img{width:100%;display:block}
+.cap{font-size:13px;color:var(--ink60);margin-top:8px}
+.prompt{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.3);border-radius:8px;padding:20px 24px;font-size:17px;margin:0 0 28px;max-width:820px}
+code{font-family:ui-monospace,Menlo,monospace;font-size:13px;background:var(--pearl);border:1px solid #F0F0F0;border-radius:2px;padding:1px 5px;letter-spacing:0;overflow-wrap:anywhere}
+.band-dark code{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.3);color:#fff}
+.src{font-size:13px;color:var(--ink60);line-height:1.6;padding:40px 0}.src p{margin:0 0 6px}
+</style>
+</head>
+<body>
+<header class="app-head"><div class="wrap">
+  <img src="UOU_CI/svg/uou-signature-uou-horizontal.svg" alt="울산대학교">
+  <span class="title">디자인 문법 · 울리니 공식형</span>
+  <nav class="tabs" aria-label="이 페이지 차례"><a href="#diff">바뀐 것</a><a href="#color">색</a><a href="#pose">자세</a><a href="#use">쓰는 자리</a><a href="#rule">금지규정</a><a href="#how">쓰는 법</a></nav>
+</div></header>
+<main>
+<section class="hero band-warm" aria-labelledby="hero-title"><div class="wrap hero-row">
+  <div>
+    <p class="eyebrow">UOU Design Grammar · Ulrinee Classic · 2026-12-04</p>
+    <h1 id="hero-title">학교 문법은 그대로,<br>울리니가 한 번 인사해요</h1>
+    <p class="lead">울산대학교 공식 디자인 문법에 마스코트 울리니를 보조 캐릭터로 더한 판이에요. 초록·윤고딕·시그니처 규칙은 정본과 똑같고, 안내문·행사 자료를 조금 더 친근하게 만들 때 써요.</p>
+    <div class="row">
+      <a class="btn btn-primary" href="https://github.com/dongjukim-79/uou-design-ulrinee-classic/blob/main/DESIGN-ULRINEE-CLASSIC.md">DESIGN-ULRINEE-CLASSIC.md</a>
+      <a class="btn btn-outline" href="https://dongjukim-79.github.io/uou-design-md/">정본 미리보기</a>
+    </div>
+  </div>
+  <img class="hero-fig" src="assets/ulrinee/ulrinee-wave.png" alt="손 흔드는 울리니">
+</div></section>
+
+<section class="band" id="diff" aria-labelledby="diff-title"><div class="wrap">
+  <p class="eyebrow">What changed</p>
+  <h2 id="diff-title">정본에서 더한 것은 울리니 하나</h2>
+  <p class="sub">색·글자·부품·인쇄 규칙은 정본(<a href="https://github.com/dongjukim-79/uou-design-md">uou-design-md</a>)을 그대로 가져왔어요. 정본이 바뀌면 이 판은 스크립트로 다시 만들어요.</p>
+  <div class="diff"><table>
+    <thead><tr><th>항목</th><th>정본</th><th>울리니 공식형</th></tr></thead>
+    <tbody>
+      <tr><td data-h="항목">브랜드 색·글꼴</td><td data-h="정본">UOU Green #006B3C · 윤고딕</td><td data-h="울리니 공식형">그대로</td></tr>
+      <tr><td data-h="항목">로고</td><td data-h="정본">학교 SVG 시그니처</td><td data-h="울리니 공식형">그대로 — 울리니는 시그니처를 대신하지 않아요</td></tr>
+      <tr><td data-h="항목">캐릭터</td><td data-h="정본">없음</td><td data-h="울리니 공식형">울리니 그림 12장 · 쓰는 자리 · 학교 금지규정 5가지</td></tr>
+      <tr><td data-h="항목">색 이름표</td><td data-h="정본">—</td><td data-h="울리니 공식형">울리니 공식 색 7가지(캐릭터 주변에만)</td></tr>
+      <tr><td data-h="항목">부품</td><td data-h="정본">—</td><td data-h="울리니 공식형"><code>mascot-figure</code> · <code>ulrinee-callout</code> · <code>badge-ulrinee</code></td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section class="band band-warm" id="color" aria-labelledby="color-title"><div class="wrap">
+  <p class="eyebrow">Color</p>
+  <h2 id="color-title">브랜드 색 하나, 캐릭터 색 일곱</h2>
+  <p class="sub">울리니 색은 캐릭터 주변(말풍선 상자·배지)에만 써요. 버튼·링크·차트는 계속 UOU Green이에요. 울리니 색 위의 글자는 흰색이 아니라 짙은 녹갈색(#2C3D28)이에요.</p>
+  <div class="grid g4" style="margin-bottom:20px">
+    <div class="sw"><div class="chip" style="background:#006B3C"></div><div class="meta"><b>#006B3C</b>UOU Green · 유일한 브랜드 색</div></div>
+    <div class="sw"><div class="chip" style="background:#004D2B"></div><div class="meta"><b>#004D2B</b>진한 띠·눌림</div></div>
+    <div class="sw"><div class="chip" style="background:#F2A900"></div><div class="meta"><b>#F2A900</b>NEW·초점·행사만</div></div>
+    <div class="sw"><div class="chip" style="background:#58595B"></div><div class="meta"><b>#58595B</b>구조용 회색</div></div>
+  </div>
+  <div class="grid g4">
+    <div class="sw"><div class="chip" style="background:#B9D887"></div><div class="meta"><b>#B9D887</b>몸 · CMYK 33/4/58/0</div></div>
+    <div class="sw"><div class="chip" style="background:#99C45C"></div><div class="meta"><b>#99C45C</b>몸 무늬 · 48/9/77/0</div></div>
+    <div class="sw"><div class="chip" style="background:#F9E79B"></div><div class="meta"><b>#F9E79B</b>뿔·배·발 · 6/11/47/0</div></div>
+    <div class="sw"><div class="chip" style="background:#76A854"></div><div class="meta"><b>#76A854</b>이마 무늬 · 60/21/81/0</div></div>
+    <div class="sw"><div class="chip" style="background:#2C3D28"></div><div class="meta"><b>#2C3D28</b>외곽선·눈 · 81/65/89/44</div></div>
+    <div class="sw"><div class="chip" style="background:#EDBE7F"></div><div class="meta"><b>#EDBE7F</b>볼 · 10/31/54/0</div></div>
+    <div class="sw"><div class="chip" style="background:#F08C8C"></div><div class="meta"><b>#F08C8C</b>입 안 · 6/58/35/0</div></div>
+    <div class="sw"><div class="chip" style="background:#F9E79B;color:#2C3D28;display:flex;align-items:center;justify-content:center;font-weight:600">글자 9.38:1</div><div class="meta"><b>크림 + 녹갈 글자</b>흰 글자는 쓰지 않아요</div></div>
+  </div>
+  <div class="official"><img src="assets/ulrinee/official/color-guide.png" alt="학교 울리니 색상규정 원본"></div>
+  <p class="cap">학교 「울리니 디자인 매뉴얼」 색상규정 원본</p>
+</div></section>
+
+<section class="band" id="pose" aria-labelledby="pose-title"><div class="wrap">
+  <p class="eyebrow">Poses</p>
+  <h2 id="pose-title">상황마다 맞는 자세 열두 가지</h2>
+  <p class="sub">모두 학교가 공개한 원본 PNG를 고치지 않고 이름만 바꿔 넣었어요. 자세만으로 뜻을 전하지 않고, 늘 문장과 함께 써요.</p>
+  <div class="grid g6">
+    <div class="pose"><img src="assets/ulrinee/ulrinee-basic.png" alt=""><b>basic</b><span>표지·기본</span></div>
+    <div class="pose"><img src="assets/ulrinee/ulrinee-wave.png" alt=""><b>wave</b><span>환영·안내</span></div>
+    <div class="pose"><img src="assets/ulrinee/ulrinee-thumbsup.png" alt=""><b>thumbsup</b><span>완료·제출</span></div>
+    <div class="pose"><img src="assets/ulrinee/ulrinee-cheer.png" alt=""><b>cheer</b><span>시험·마감 응원</span></div>
+    <div class="pose"><img src="assets/ulrinee/ulrinee-thinking.png" alt=""><b>thinking</b><span>빈 화면·FAQ</span></div>
+    <div class="pose"><img src="assets/ulrinee/ulrinee-surprised.png" alt=""><b>surprised</b><span>중요 변경 알림</span></div>
+    <div class="pose"><img src="assets/ulrinee/ulrinee-sulky.png" alt=""><b>sulky</b><span>「아쉬워요」</span></div>
+    <div class="pose"><img src="assets/ulrinee/ulrinee-study.png" alt=""><b>study</b><span>강의·학습</span></div>
+    <div class="pose"><img src="assets/ulrinee/ulrinee-campus.png" alt=""><b>campus</b><span>지도·길 안내</span></div>
+    <div class="pose"><img src="assets/ulrinee/ulrinee-graduation.png" alt=""><b>graduation</b><span>졸업·학위</span></div>
+    <div class="pose"><img src="assets/ulrinee/ulrinee-heart.png" alt=""><b>heart</b><span>감사·축하</span></div>
+    <div class="pose"><img src="assets/ulrinee/ulrinee-jacket.png" alt=""><b>jacket</b><span>학생 행사</span></div>
+  </div>
+</div></section>
+
+<section class="band band-warm" id="use" aria-labelledby="use-title"><div class="wrap">
+  <p class="eyebrow">In use</p>
+  <h2 id="use-title">한 페이지에 한 번, 밝은 바탕 위에서</h2>
+  <p class="sub">울리니는 안내 상자나 빈 화면에 한 번만 나와요. 공지 카드·표·차트 같은 정보 자리에는 넣지 않고, 학교 시그니처 대신 쓰지도 않아요.</p>
+  <p class="cap" style="margin:-20px 0 28px">이 미리보기는 견본을 보여 주려고 울리니를 여러 번 넣었어요. 실제 페이지에는 한 번만 넣어요.</p>
+  <div class="callout" style="margin-bottom:28px"><img src="assets/ulrinee/ulrinee-wave.png" alt=""><div><b>신입생 여러분, 반가워요!</b><br>수강신청은 2월 10일(화) 10시에 열려요. 처음이라면 아래 「수강신청 따라 하기」부터 보세요.</div></div>
+  <div class="grid g3" style="margin-bottom:28px">
+    <a class="card" href="#use"><span class="badge b-cat">학사</span> <span class="badge b-new">NEW</span><h3 style="margin-top:12px">2027학년도 1학기 수강신청 일정 안내</h3><div class="date">2026-12-04 · 학사지원팀</div></a>
+    <a class="card" href="#use"><span class="badge b-ul">신입생</span><h3 style="margin-top:12px">수강신청 따라 하기 — 처음 쓰는 분께</h3><div class="date">2026-12-04 · 학생지원팀</div></a>
+    <a class="card" href="#use"><span class="badge b-ul">학생 행사</span><h3 style="margin-top:12px">겨울 캠퍼스 탐방 신청</h3><div class="date">2026-12-11 · 대외홍보팀</div></a>
+  </div>
+  <div class="empty"><img src="assets/ulrinee/ulrinee-thinking.png" alt="">아직 등록된 자료가 없어요</div>
+</div></section>
+
+<section class="band" id="rule" aria-labelledby="rule-title"><div class="wrap">
+  <p class="eyebrow">Rules</p>
+  <h2 id="rule-title">울리니를 쓸 때 지킬 것</h2>
+  <p class="sub">울리니의 저작권과 활용 권한은 울산대학교에 있어요. 학교 매뉴얼의 금지규정 다섯 가지를 그대로 지켜요. 없는 자세가 필요하면 새로 만들지 말고 대외홍보팀에 물어요.</p>
+  <div class="grid g2">
+    <ul class="rules">
+      <li>기울이지 않아요</li><li>선 굵기·선 색을 바꾸지 않아요</li><li>색을 바꾸지 않아요 — 초록·흑백·흰 실루엣도 안 돼요</li><li>형태·비율을 바꾸지 않아요 — 늘이기·누르기·잘라 넣기 금지</li><li>일부를 바꾸지 않아요 — 소품 덧붙이기·얼굴 바꾸기·AI로 새 자세 만들기 금지</li>
+    </ul>
+    <ul class="rules ok">
+      <li>원본 PNG를 높이로만 줄이고 키워요</li><li>한 페이지에 한 번, 화면 높이의 25% 이하</li><li>흰 바탕·따뜻한 흰·크림 바탕 위에만, 주변에 그림 높이 25% 여백</li><li>표·차트·공문·결재 문서·초록 바탕에는 넣지 않아요</li><li>늘 문장과 함께 — 자세만으로 뜻을 전하지 않아요</li>
+    </ul>
+  </div>
+  <div class="official"><img src="assets/ulrinee/official/prohibited.png" alt="학교 울리니 금지규정 원본"></div>
+  <p class="cap">학교 「울리니 디자인 매뉴얼」 비율 및 금지규정 원본</p>
+</div></section>
+
+<section class="band band-dark" id="how" aria-labelledby="how-title"><div class="wrap">
+  <p class="eyebrow">How to use</p>
+  <h2 id="how-title">문서 하나와 그림 폴더를 함께 건네요</h2>
+  <p class="sub">AI에게 <code>DESIGN-ULRINEE-CLASSIC.md</code>를 첨부하고, 그림이 필요하면 <code>assets/ulrinee/</code>도 같이 넣어요.</p>
+  <p class="prompt">「이 디자인 문법대로 신입생 수강신청 안내 페이지를 만들어 줘. 울리니는 맨 위 안내 상자에 한 번만 넣어 줘.」</p>
+  <div class="row">
+    <a class="btn btn-on-dark" href="https://github.com/dongjukim-79/uou-design-ulrinee-classic">GitHub 저장소</a>
+    <a class="btn btn-on-dark" href="https://dongjukim-79.github.io/uou-design-ulrinee-modern/">모던형 보기</a>
+  </div>
+</div></section>
+
+<section class="wrap src" aria-label="출처와 권리">
+  <p>울리니 캐릭터와 학교 로고(UI)의 권리는 울산대학교에 있어요. 학교 홈페이지(대학소개 › 대학상징 › 마스코트 캐릭터, 울산대 UI)에 공개된 원본을 고치지 않고 실었고, 학교 업무용 비상업 용도로만 써요.</p>
+  <p>이 페이지의 글꼴: Pretendard(SIL OFL 1.1). 실제 업무 문서는 윤고딕(상용, 이 저장소에 없음)을 써요. 견본 속 날짜·행사는 예시예요.</p>
+</section>
+</main>
+</body>
+</html>
